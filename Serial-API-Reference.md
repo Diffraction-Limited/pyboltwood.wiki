@@ -13,12 +13,12 @@ All messages are ASCII-encoded strings and are newline terminated.
 ## Requests
 ### Syntax
 ```regex
-[GP] subsystem parameter (value)\n
+[GP] interface property (value)\n
 ```
 
 - Arg1 (`[GP]`): "G" for parameter retrieval from the device, P for parameter setting
-- Arg2 (`subsystem`): shorthand ID of subsystem or ASCOM interface to retrieve a parameter from (e.g. "OC" for Observing Conditions, "SM" for Safety Monitor, "DD" for Device Descriptor)
-- Arg3 (`parameter`): ID of the parameter to access from the list below
+- Arg2 (`interface`): shorthand ID of subsystem or ASCOM interface to retrieve a parameter from (e.g. "OC" for Observing Conditions, "SM" for Safety Monitor, "DD" for Device Descriptor)
+- Arg3 (`property`): ID of the parameter to access from the list below
 - Arg4 (`(value)`): (optional) string-encoded value to set in a "P" message
 
 ### Examples
