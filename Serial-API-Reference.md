@@ -52,7 +52,7 @@ Response:
 1 Invalid argument: Parameter not supported
 ```
 
-# Parameters
+# Properties
 
 ## Observing Conditions (OC)
 - **averageperiod**: Returns the time period over which observations will be averaged
