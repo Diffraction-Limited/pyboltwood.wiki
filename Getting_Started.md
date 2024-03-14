@@ -7,6 +7,12 @@
 
 > **NOTE:** This guide assumes you have Python 3.10 or greater installed on your system with the installation added to your PATH environment variable, and are familiar with basic Python toolchain tools like PyPI. You can verify this by executing:
 
+```bash
+>> python --version
+Python 3.11.8 (tags/v3.11.8:db85d51, Feb  6 2024, 22:03:32) [MSC v.1937 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license" for more information.
+```
+
 pyboltwood is available on PyPI: [pyboltwood project page](https://pypi.org/project/pyboltwood). Begin by downloading the latest Boltwood Python package using PyPI on your command line:
 
 ```bash
